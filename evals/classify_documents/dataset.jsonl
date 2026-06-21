@@ -1,0 +1,8 @@
+{"text": "this product is good", "expected": "positive"}
+{"text": "really good experience overall", "expected": "positive"}
+{"text": "this is bad", "expected": "negative"}
+{"text": "a bad day for support", "expected": "negative"}
+{"text": "it was ok", "expected": "neutral"}
+{"text": "ok, fine I guess", "expected": "neutral"}
+{"text": "the weather report for tomorrow", "expected": "neutral"}
+{"text": "I have no strong feelings", "expected": "neutral"}
