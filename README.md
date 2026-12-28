@@ -32,7 +32,7 @@ docker compose up -d          # LiteLLM Gateway + Postgres (선택)
 이 템플릿은 GitHub Spec Kit을 채택합니다. 새 기능은 spec부터:
 ```bash
 uvx --from git+https://github.com/github/spec-kit specify init   # 최초 1회
-# 이후 에이전트에서 /speckit.specify → /speckit.plan → /speckit.tasks → /speckit.implement
+# 이후 에이전트에서 /speckit-specify → /speckit-plan → /speckit-tasks → /speckit-implement
 ```
 강제 게이트(hooks/CI)와 고유 단계(다중에이전트 토론·리뷰)는 Spec Kit 위에 얹습니다. 자세한 절차는 [`AGENTS.md`](AGENTS.md) §개발 워크플로우.
 

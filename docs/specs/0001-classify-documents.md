@@ -1,6 +1,6 @@
 # Spec 0001: 문서 배치 분류 (classify_documents)
 
-> Spec Kit 채택 전의 샘플 사양. 실제로는 `/speckit.specify`로 생성/관리한다.
+> Spec Kit 채택 전의 샘플 사양. 실제로는 `/speckit-specify`로 생성/관리한다.
 
 ## 문제
 대량의 텍스트 문서를 정해진 라벨 집합으로 분류해야 한다.
