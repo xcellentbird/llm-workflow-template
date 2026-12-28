@@ -21,7 +21,7 @@
 
 ## Process
 - Spec-Driven Development (Spec Kit): spec -> plan -> tasks -> implement -> analyze.
-- Independent review (worker != grader): a subagent and/or cross-model `with-codex`.
+- Independent review (worker != grader): a subagent and/or cross-model review (Codex).
 - Escalate to a human when a change deviates from, or is not covered by, the spec.
 
 ## Forbidden

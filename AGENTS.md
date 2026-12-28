@@ -31,11 +31,11 @@ GitHub Spec Kit + 강제 게이트 + 교차 에이전트 리뷰. 단계:
 0. **Spec** — `/speckit-specify` → `specs/<feature>/spec.md`. 수용기준을 요구사항 ID에 매핑.
 1. **Research** — 관련 코드·ADR·테스트 파악.
 2. **요구사항 구체화** — 수용기준을 Given/When/Then으로.
-3. **설계 토론(Multi-Agent Debate)** — 대안 ≥2개. `with-codex`로 다른 모델 의견을 받아 비교·선택 → **ADR**(`docs/adr/`).
+3. **설계 토론(Multi-Agent Debate)** — 대안 ≥2개. 교차 모델 검토(Codex)로 다른 모델 의견을 받아 비교·선택 → **ADR**(`docs/adr/`).
 4. **계획** — `/speckit-plan`·`/speckit-tasks`. 작업별 테스트 전략.
-5. **계획 검토** — `/speckit-analyze` + 서브에이전트/with-codex (작업자 ≠ 채점자).
+5. **계획 검토** — `/speckit-analyze` + 서브에이전트/교차 모델 검토(Codex) (작업자 ≠ 채점자).
 6. **TDD 구현** — `/speckit-implement`. Red → Green → Refactor, 한 번에 한 작업.
-7. **코드 검토** — 서브에이전트/with-codex + 자동 게이트.
+7. **코드 검토** — 서브에이전트/교차 모델 검토(Codex) + 자동 게이트.
 8. **휴먼 에스컬레이션** — 아래 트리거 시 **중단하고 사용자에게 질의**.
 9. **PR** — main 보호, 필수 상태체크, 사람 최종 승인.
 
