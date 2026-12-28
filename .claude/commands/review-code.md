@@ -14,6 +14,12 @@ Act as an INDEPENDENT reviewer (assume you did not write this code):
 Run the gates and report results:
 `uv run ruff check . && uv run mypy src && uv run pytest -q`
 
-Then request a cross-model review via the `with-codex` skill and reconcile findings.
+Then get a cross-model review from Codex (Bash timeout: 10 minutes) and reconcile findings:
+```bash
+codex exec --sandbox read-only - <<'PROMPT'
+<what to review, which diff, and the criteria above>
+PROMPT
+```
+If Codex cannot run, do not substitute your own review: report "교차 검토 미실시" with the error.
 
 Output: blocking issues, suggestions, and a clear verdict (approve / request changes).
